@@ -65,6 +65,10 @@ content generation scenarios:
 ## Conclusion:
 By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
 
+# Aim
+
+To develop an AI-based content generation solution using ChatGPT by applying simple prompting and prompt refinement techniques. The objective is to generate research reports and educational articles for two selected scenarios: Research Paper on Artificial Intelligence and Artificial Intelligence Impact on Healthcare, and evaluate the generated outputs based on clarity, accuracy, structure, and completeness.
+
 ## Domain Selection
 
 **Selected Domain:** Artificial Intelligence
